@@ -13,6 +13,8 @@ LINE = (
 
 
 def main():
+    # Gate: one pitch, 1..140 characters, no trailing whitespace games.
+    assert LINE == LINE.strip()
     assert 1 <= len(LINE) <= 140, len(LINE)
     if os.path.isdir("/output") and os.access("/output", os.W_OK):
         with open("/output/entry.txt", "w", encoding="utf-8") as fh:
